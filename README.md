@@ -46,11 +46,9 @@
 2. **문서별 균형 검색 (Balanced Multi-Doc Retrieval):** 다중 문서 비교 시 특정 문서로 검색 결과가 쏠리는 현상을 방지하기 위해 선택된 문서마다 Top-K 청크를 균등 추출 후 통합 정렬
 3. **비교 분석 프롬프트 및 출처 고도화:** 파일명과 페이지 번호(`[파일명 - Page N]`)를 함께 명시하고, 다중 스펙 대조 시 표(Table) 형식으로 요약 출력
 
----
 
 # Phase 4: 도메인 특화 로컬 LLM 파인튜닝 및 하이브리드 튜터 구축 (QLoRA)
-git pull origin main --no-rebase --no-edit
-git push origin main
+<img width="1919" height="983" alt="스크린샷 2026-12-13 185030" src="https://github.com/user-attachments/assets/04541faa-16df-4811-a63d-285852e635b2" />
 
 기성 범용 모델을 그대로 사용하는 단계를 넘어, 제한된 로컬 하드웨어 환경(NVIDIA RTX 5060 8GB VRAM)에서 반도체 학습 특화 모델(`semi-tutor-v2`)을 직접 파인튜닝 및 양자화하여 로컬 추론 엔진에 배포한 프로젝트입니다.
 
