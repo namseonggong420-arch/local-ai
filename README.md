@@ -49,6 +49,8 @@
 ---
 
 # Phase 4: 도메인 특화 로컬 LLM 파인튜닝 및 하이브리드 튜터 구축 (QLoRA)
+git pull origin main --no-rebase --no-edit
+git push origin main
 
 기성 범용 모델을 그대로 사용하는 단계를 넘어, 제한된 로컬 하드웨어 환경(NVIDIA RTX 5060 8GB VRAM)에서 반도체 학습 특화 모델(`semi-tutor-v2`)을 직접 파인튜닝 및 양자화하여 로컬 추론 엔진에 배포한 프로젝트입니다.
 
